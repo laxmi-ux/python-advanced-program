@@ -1,0 +1,12 @@
+from tkinter import *
+root=Tk()
+root.geometry("658x588")
+f1=Frame(root,bg="yellow",borderwidth=55,relief=SUNKEN)
+f1.pack(side=LEFT,fill="y")
+f2=Frame(root,bg="grey",borderwidth=55,relief=SUNKEN)
+f2.pack(side=TOP)
+l=Label(f1,text="project")
+l1=Label(f2,text="Laxmi")
+l.pack(pady=134)
+l1.pack(padx=123)
+root.mainloop()
